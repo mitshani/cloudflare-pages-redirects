@@ -1,4 +1,14 @@
-# Cloudflare Pages Redirects
+# Cloudflare Pages Redirects (ARCHIVED)
+
+NOTE: This repo has been archived and is no longer maintained. We've migrated from middleware/_redirects files to a unified Cloudflare Worker called [Router](https://github.com/inds-space/Public_Router), which will help you manage redirects at the account level.
+
+This DOES NOT mean that you can't use this, it just means that there's something ([Router](https://github.com/inds-space/Public_Router)) better to use than this. 
+
+I did this due to 2 reasons:
+1. We normally have so many redirects that we need to host that configuring it per-page will waste your time.
+2. It's much more robust and simple to have ONE SINGLE WORKER do it all at the account level.
+
+---
 
 This repo is a simple guide to setting up redirects on Cloudflare Pages. It includes code examples and instructions you can copy directly into your project.
 
